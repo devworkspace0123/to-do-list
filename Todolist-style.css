@@ -1,0 +1,117 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6f0ff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    font-weight: 300;
+    color: #5a5a5a;
+
+p {
+    font-size: 30px;
+    font-weight: 400;
+    color: #6d4aff;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+
+.User_input,
+.Date_input {
+    padding: 12px;
+    margin: 6px;
+    border: 1px solid #d8c8ff;
+    border-radius: 12px;
+    outline: none;
+    font-size: 14px;
+    background: #ffffff;
+    transition: 0.2s;
+    font-weight: 300;
+}
+
+.User_input:focus,
+.Date_input:focus {
+    border-color: #b79cff;
+    box-shadow: 0 0 6px rgba(183, 156, 255, 0.3);
+}
+
+
+.add-button {
+    padding: 12px 18px;
+    margin-left: 6px;
+    border: none;
+    border-radius: 12px;
+    background: #b79cff;
+    color: white;
+    font-weight: 400;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.add-button:hover {
+    background: #a084f5;
+    transform: translateY(-1px);
+}
+
+
+.display {
+    margin-top: 30px;
+    width: 320px;
+}
+
+
+.display div {
+    background: #ffffff;
+    border: 1px solid #f0eaff;
+    padding: 10px 12px;
+    margin: 8px 0;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: none;
+    transition: 0.2s;
+    animation: pop 0.15s ease-in;
+}
+
+
+.display div span {
+    font-size: 14px;
+    font-weight: 300;
+    color: #4b4b4b;
+}
+
+
+.display div:hover {
+    transform: scale(1.01);
+}
+
+
+.display button {
+    background: #f3e8ff;
+    border: none;
+    color: #6d4aff;
+    padding: 5px 9px;
+    border-radius: 8px;
+    font-weight: 300;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.display button:hover {
+    background: #e6d9ff;
+}
+
+
+@keyframes pop {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}}
